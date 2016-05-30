@@ -5,5 +5,6 @@
 
 # [モリジョビ](http://morijyobi.ac.jp/)
 
-![](http://morijyobi.ac.jp/img/submap/img_jsystem_tokutyo_1.png)
+![モリジョビ画像](![](http://morijyobi.ac.jp/img/submap/img_jsystem_tokutyo_1.png))
 
+_こっひは俺の嫁ぇーーーーーーー_
